@@ -1,5 +1,5 @@
 ### 一、初始化接口
-* http://domain/record/init?s=xxxxx
+* http://domain/record/init?i={appid}s=xxxxx
 
 response
 ```
