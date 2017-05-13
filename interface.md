@@ -21,7 +21,7 @@ response
 |pns|string|报名列表|
 
 
-### 二、媒介配置接口
+### 三、媒介配置接口
 * http://domain/app/config?i={appid}
 
 response
