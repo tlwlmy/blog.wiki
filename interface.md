@@ -2,5 +2,6 @@
 * http://domain/record/pk_upload?s=xxxxx&pk=com.xxx|com.xxx
 
 |参数|类型|说明|
+|---|---|---|
 |s|string|加密串|
 |pks|string|报名列表|
