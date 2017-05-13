@@ -9,6 +9,8 @@
 
 ### 包名上报接口
 * http://domain/record/init?s=xxxxx
+
+response
 ```
 {
   c: 0,
