@@ -13,7 +13,7 @@ response
 ```
 
 ### 二、包名上报接口
-* http://domain/record/pk_upload?s=xxxxx&pk=com.xxx|com.xxx
+* http://domain/record/pk_upload?s=xxxxx&pks=com.xxx|com.xxx
 
 |参数|类型|说明|
 |---|---|---|
