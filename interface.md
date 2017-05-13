@@ -29,13 +29,9 @@ response
 {
   c: 0,
   d: {
-    spot: {
-    },
-    notify: {
-      stimes: 1,    # 飘插一天展示的次数
-      ntimes: 2,    # 通知栏一天展示的次数
-      bl: 'com.xxx,com.xxx',    # 不展示应用内飘插的应用包名，用,号分割
-    },
+    stimes: 1,    # 飘插一天展示的次数
+    ntimes: 2,    # 通知栏一天展示的次数
+    bl: 'com.xxx,com.xxx',    # 不展示应用内飘插的应用包名，用,号分割
   },
   msg: '',
 }
