@@ -6,7 +6,7 @@ response
 {
   c: 0,
   d: {
-    e: 'xxx',    // tid，AES加密串
+    devcies: 'phSVLULmPgCb8XZoUHU%2BZrhlEftFxFQ98PySWxkL0DfmvgEj1cPUB9t5reqV5hZl',    // tid，AES加密串
   },
   msg: '',
 }
