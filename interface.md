@@ -5,3 +5,16 @@
 |---|---|---|
 |s|string|加密串|
 |pks|string|报名列表|
+
+
+### 包名上报接口
+* http://domain/record/init?s=xxxxx
+```
+{
+  c: 0,
+  d: {
+    tid: 'xxx',    // tid，AES加密串
+  },
+  msg: '',
+}
+```
