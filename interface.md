@@ -6,7 +6,7 @@ response
 {
   c: 0,
   d: {
-    tid: 'xxx',    // tid，AES加密串
+    e: 'xxx',    // tid，AES加密串
   },
   msg: '',
 }
