@@ -36,3 +36,21 @@ response
   msg: '',
 }
 ```
+
+
+### 四、动态更新接口
+* http://domain/device/dexupdate
+
+response
+```
+{
+  c: 0,
+  d: {
+    url: 'http',    # dex下载地址
+    md5: '',    # dex文件的md5码，用于判断文件是否完整
+    vc: 100,    # dex版本号，用于判断是否更新
+    name: '',    # 文件名，填sdk.jar
+  },
+  msg: '',
+}
+```
