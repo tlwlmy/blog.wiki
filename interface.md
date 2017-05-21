@@ -1,5 +1,5 @@
 ### 一、初始化接口
-* http://domain/record/init?i={appid}&s=xxxxx
+* http://domain/device/init?i={appid}&s=xxxxx
 
 response
 ```
@@ -13,7 +13,7 @@ response
 ```
 
 ### 二、包名上报接口
-* http://domain/record/pns?i={appid}&s=xxxxx&pns=com.xxx|com.xxx
+* http://domain/device/pns?i={appid}&s=xxxxx&pns=com.xxx|com.xxx
 
 |参数|类型|说明|
 |---|---|---|
